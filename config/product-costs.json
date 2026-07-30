@@ -1,0 +1,9 @@
+{
+  "_comment": "OPSIONAL. Isi harga modal per produk supaya analisa optimasi bisa berbasis PROFIT, bukan cuma omzet. Kalau file ini kosong/tidak ada produk yang cocok, analisa otomatis fallback ke omzet seperti biasa — tidak ada yang error kalau tidak diisi.",
+  "_format": "Key = kode produk yang muncul di nama produk Anda (mis. FS154, VL002 — huruf besar + angka). Value = { costPrice: harga modal per unit dalam Rupiah, margin (opsional, dihitung otomatis dari costPrice kalau tidak diisi) }",
+  "_example": {
+    "FS154": { "costPrice": 45000 },
+    "VL002": { "costPrice": 38000 }
+  },
+  "products": {}
+}

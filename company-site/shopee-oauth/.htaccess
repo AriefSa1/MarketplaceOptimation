@@ -1,0 +1,6 @@
+# Blokir akses HTTP langsung ke file konfigurasi & token — PHP tetap bisa
+# membacanya lewat require()/file_get_contents() dari dalam server, ini cuma
+# memblokir orang yang coba buka file-nya lewat browser.
+<FilesMatch "^(config\.php|token_.*\.json)$">
+  Require all denied
+</FilesMatch>

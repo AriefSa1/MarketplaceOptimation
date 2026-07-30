@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-07-28T03:31:00+07:00",
+  "note": "Ringkasan harian dari daily-sync.js. Shopee = data hari ini (harian). TikTok = Data Compass 7 hari terakhir (akumulasi). Jangan bandingkan langsung angka Shopee harian vs TikTok 7-hari.",
+  "shops": {
+    "vilofistyle_shopee": {
+      "uv": 3, "uv_ratio": -0.25,
+      "pv": 5, "pv_ratio": -0.444,
+      "atc_units": 0,
+      "placed_gmv": 0, "confirmed_gmv": 0, "paid_gmv": 0,
+      "ads_balance": 40763.38, "ads_spend_today": 258.74,
+      "active_campaigns": 0, "has_sales_today": false
+    },
+    "vilofyootd_tiktok": {
+      "window": "7d",
+      "top_product": "Mix & Match One Set 3in1 Outfit Simp",
+      "top_product_gmv": 2192696,
+      "total_gmv_approx": 2360380,
+      "products_with_gmv": 2,
+      "ads": "GMV Max + Campaign terdeteksi, angka belum tersedia via rendered text"
+    },
+    "flarionstyle_shopee": {
+      "uv": 100, "uv_ratio": 0.887,
+      "pv": 178, "pv_ratio": 0.589,
+      "atc_units": 10, "atc_ratio": 4.0,
+      "placed_gmv": 0, "confirmed_gmv": 0, "paid_gmv": 0,
+      "ads_balance": 90764.86, "ads_spend_today": 4230.52,
+      "campaigns_total": 3, "campaigns_active": 0, "campaigns_paused": 3,
+      "has_sales_today": false,
+      "funnel_leak": "ATC 10 tapi 0 placed order -> checkout bocor"
+    },
+    "flarionstyle_tiktok": {
+      "window": "7d",
+      "top_product": "Bianca OOTD",
+      "top_product_gmv": 759182,
+      "total_gmv_approx": 3556405,
+      "products_with_gmv": 8,
+      "ads": "GMV Max + Campaign terdeteksi, angka belum tersedia via rendered text"
+    }
+  }
+}

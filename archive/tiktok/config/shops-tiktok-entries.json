@@ -1,0 +1,14 @@
+[
+  {
+    "name": "vilofyootd",
+    "platform": "tiktok",
+    "cookieFile": "data/vilofyootd-tiktok-cookies.json",
+    "dashboardUrl": "https://seller-id.tiktok.com/homepage"
+  },
+  {
+    "name": "flarionstyle",
+    "platform": "tiktok",
+    "cookieFile": "data/flarionstyle-tiktok-cookies.json",
+    "dashboardUrl": "https://seller-id.tiktok.com/homepage"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "vilofistyle",
+    "platform": "shopee",
+    "cookieFile": "data/vilofistyle-shopee-cookies.json",
+    "dashboardUrl": "https://seller.shopee.co.id/"
+  },
+  {
+    "name": "flarionstyle",
+    "platform": "shopee",
+    "cookieFile": "data/flarionstyle-shopee-cookies.json",
+    "dashboardUrl": "https://seller.shopee.co.id/"
+  }
+]
